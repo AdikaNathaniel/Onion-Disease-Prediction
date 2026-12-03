@@ -44,7 +44,7 @@ The model was trained on the **onion subset** of the [TOM2024 dataset](https://d
 | **LR Schedule** | Cosine annealing with linear warmup |
 | **Augmentation** | CutMix, Mixup, RandomFlip, Rotation, Zoom, Brightness, Contrast |
 | **Regularization** | Dropout(0.3), Label Smoothing, Class Weights for imbalance |
-| **Quantization** | Float16 post-training quantization |
+| **Quantization** | INT8 post-training quantization |
 
 ### Training Strategy
 
@@ -60,7 +60,7 @@ The model uses a **3-stage progressive fine-tuning** approach:
 
 | Metric | Value |
 |--------|-------|
-| **Full Model Test Accuracy** | 100.00% |
+| **Full Model Test Accuracy** | 94.23% |
 | **TFLite INT8 Accuracy** | 94.23% |
 | **TFLite Model Size** | 5.99 MB |
 | **Inference** | On-device (mobile) + server-side (backend) |
@@ -103,7 +103,7 @@ No pre-trained ML models existed for onion disease classification on the TOM2024
 ### Treatment Recommendations
 - **Detailed guides** — Symptoms, treatment steps, prevention, local product recommendations
 - **Voice playback** — Listen to treatment advice via Google TTS
-- **5 languages** — English, Twi, Dagbani, Ewe, Hausa
+- **9 languages** — English, Twi, Dagbani, Ewe, Hausa, Mampruli, French, Kusaal and Gurene.
 
 ### Analytics & Dashboards
 - **Farmer** — Personal scan history, disease distribution charts
