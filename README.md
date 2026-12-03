@@ -2,7 +2,7 @@
 
 **AI-Powered Onion Disease Detection for Farmers in Ghana**
 
-> Currently in **Live** on Google Play Store
+> Currently **Live** on Google Play Store
 
 ---
 
@@ -217,10 +217,14 @@ static const String baseUrl = 'https://onion-guard.duckdns.org';
 | Language | Code | Region |
 |----------|------|--------|
 | English | `en` | Default |
+| French | `fr` | Francophone West Africa |
 | Twi | `tw` | Ashanti Region |
-| Dagbani | `dg` | Northern Ghana |
+| Dagbani | `dg` | Northern Region |
 | Ewe | `ee` | Volta Region |
 | Hausa | `ha` | West Africa |
+| Mampruli | `maw` | North East Region |
+| Kusaal | `kus` | Upper East Region |
+| Gurene | `gur` | Upper East Region |
 
 240+ translated UI strings with voice guidance in all languages.
 
@@ -290,7 +294,7 @@ OnionGuard/
 
 ## Google Play Store
 
-OnionGuard is currently in **live** on the Google Play Store. The app targets onion farmers, where early disease detection can prevent significant crop losses and improve food security.
+OnionGuard is currently **live** on the Google Play Store. The app targets onion farmers, where early disease detection can prevent significant crop losses and improve food security.
 Simply type "OnionGuard" or use the link ``https://play.google.com/store/apps/details?id=com.onionguard.app`` to get access to the app on playstore.
 
 ---
