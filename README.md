@@ -2,7 +2,7 @@
 
 **AI-Powered Onion Disease Detection for Farmers in Ghana**
 
-> Currently in **Closed Testing** on Google Play Store
+> Currently in **Live** on Google Play Store
 
 ---
 
