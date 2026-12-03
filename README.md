@@ -290,7 +290,8 @@ OnionGuard/
 
 ## Google Play Store
 
-OnionGuard is currently in **closed testing** on the Google Play Store. The app targets onion farmers, where early disease detection can prevent significant crop losses and improve food security.
+OnionGuard is currently in **live** on the Google Play Store. The app targets onion farmers, where early disease detection can prevent significant crop losses and improve food security.
+Simply type "OnionGuard" or use the link ``https://play.google.com/store/apps/details?id=com.onionguard.app`` to get access to the app on playstore.
 
 ---
 
